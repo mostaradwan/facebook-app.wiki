@@ -17,7 +17,7 @@ Different users will have different analyses based on the type of photos they ha
 * 
 * etc
 
-## App's User Work-flow:
+## App User's Work-flow:
 
 1. To access this Facebook App, the user must give access to their photos and likes to get a review on their image posts or photos.
 
