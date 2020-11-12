@@ -1,13 +1,33 @@
 # Facebook Photo Review Guide
 
-1.) To access this Facebook App, the user must give access to their photos and likes to get a review on their image posts or photos.
+## Purpose:
 
-2.) Now the user will choose the date and will also choose the type of photo he wants to be reviewed, it can be a maximum liked photo or a minimum liked the photo.   
+We intend to build a Facebook app "FB Analyst", wherein Facebook users have the option of running an analysis on their photos, retrieved from their Facebook account. The Google Vision API is used to run Computer Vision Analysis on those user-photos based on their likes and uploaded date. The labels which have the maximum percentage from the google analysis will be selected and gets printed as an asset to the photo. By these labels, the user can have a perspective about his likes from his/her followers/friends. So, the user can post the photos according to our app analysis and gain more reach or likes on Facebook.
 
-3.) If he chooses a maximum liked photo he will get a review by image analysis google API on the things present in the user's photo.
+## Highlights:
+
+Different users will have different analyses based on the type of photos they have with more likes or reach. Every user will get a detailed analysis of what their followers or friends liked photos have in it.
+ 
+## GUI Mock-up Screens:
+
+
+## App Requirements:
+
+* Users should be able to login using their Facebook ID.
+* 
+* etc
+
+## App's User Flow:
+
+1. To access this Facebook App, the user must give access to their photos and likes to get a review on their image posts or photos.
+
+2. Now the user will choose the date and will also choose the type of photo he wants to be reviewed, it can be a maximum liked photo or a minimum liked 
+    photo.   
+
+3. If he chooses a maximum liked photo he will get a review by image analysis google API on the things present in the user's photo.
 The user will get a review on what things the user's friends liked most in the user's photo.
 
-4.)  If he chooses a minimum liked photo he will get a review by image analysis google API on the things present in the user's photo.
+4. If he chooses a minimum liked photo he will get a review by image analysis google API on the things present in the user's photo.
 The user will get a review on what things the user's friends didn't like much in the user's photo.
 
-5.) As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
+5. As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
