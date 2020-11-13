@@ -10,10 +10,10 @@ Different users will have different analyses based on the type of photos they ha
  
 ## GUI Mock-up Screens:
 ### MAX linked photo
-![](![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001121.jpg))
+![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001121.jpg)
 
 ### MIN linked photo
-![](![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001120.jpg))
+![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001120.jpg)
 
 ## App Requirements:
 
