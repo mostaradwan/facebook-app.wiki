@@ -9,7 +9,11 @@ We intend to build a Facebook app "FB Analyst", wherein Facebook users have the 
 Different users will have different analyses based on the type of photos they have with more likes or reach. Every user will get a detailed analysis of what their followers or friends liked photos have in it.
  
 ## GUI Mock-up Screens:
+### MAX linked photo
+![](![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001121.jpg))
 
+### MIN linked photo
+![](![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001120.jpg))
 
 ## App Requirements:
 
