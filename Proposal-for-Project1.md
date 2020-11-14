@@ -18,8 +18,6 @@ Different users will have different analyses based on the type of photos they ha
 ## App Requirements:
 
 * Users should be able to login using their Facebook ID.
-* 
-* etc
 
 ## App User's Work-flow:
 
