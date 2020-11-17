@@ -60,4 +60,4 @@ Step 4: Selected pics are then fed to Google API
 
 Step 5: Google Vision API outputs  labels on pics
 
-Step 6:App gives a brief analysis of that pic based on labels in result
+Step 6: App gives a brief analysis of that pic based on labels in result
