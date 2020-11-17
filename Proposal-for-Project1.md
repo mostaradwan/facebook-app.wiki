@@ -45,3 +45,19 @@ The user will get a review on what things the user's friends liked most in the u
 The user will get a review on what things the user's friends didn't like much in the user's photo.
 
 5. As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
+
+
+###Process
+
+step 1 :
+Getting all pics of user from FB
+
+step 2: Those pics will go to data store
+
+Step 3: Then app will calculate max and min loked pics and then ask user to select max or min liked pics as per his/her choice
+
+Step 4: Selected pics are then fed to Google API
+
+Step 5: Google Vision API outputs  labels on pics
+
+Step 6:App gives brief analysis of that pic based on labels in result
