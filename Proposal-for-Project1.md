@@ -47,8 +47,7 @@ The user will get a review on what things the user's friends didn't like much in
 
 5. As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
 
-
-## Process:
+### Process:
 
 step 1: Getting all pics of the user from FB
 
