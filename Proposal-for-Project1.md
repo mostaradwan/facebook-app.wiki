@@ -2,11 +2,11 @@
 
 ## Purpose:
 
-We intend to build a Facebook app "FB Analyst", wherein Facebook users have the option of running an analysis on their photos, retrieved from their Facebook account. The Google Vision API is used to run Computer Vision Analysis on those user-photos based on their likes and uploaded date. The labels which have the maximum percentage from the google analysis will be selected and gets printed as an asset to the photo. By these labels, the user can have a perspective about his likes from his/her followers/friends. So, the user can post the photos according to our app analysis and gain more reach or likes on Facebook.
+We intend to build a Facebook app "FB Analyst", wherein Facebook users have the option of running an analysis on their photos, retrieved from their Facebook account. The Google Vision API is used to run Computer Vision Analysis on those user-photos based on their likes and uploaded date. The labels which have the maximum percentage from the google analysis will be selected and get printed as an asset to the photo. By these labels, the user can have a perspective about his likes from his/her followers/friends. So, the user can post the photos according to our app analysis and gain more reach or likes on Facebook.
 
 ## Highlights:
 
-Different users will have different analyses based on the type of photos they have with more likes or reach. Every user will get a detailed analysis of what their followers or friends liked photos have in it.
+Different users will have different analyses based on the type of photos they have with more likes or reach. Every user will get a detailed analysis of what their followers or friends liked photos have in them.
  
 ## GUI Mock-up Screens:
 ### MAX linked photo
@@ -30,6 +30,7 @@ Different users will have different analyses based on the type of photos they ha
 ## App Requirements:
 
 * Users should be able to login using their Facebook ID.
+* Users must allow the App to access their FB photos.
 
 ## App User's Work-flow:
 
@@ -47,17 +48,16 @@ The user will get a review on what things the user's friends didn't like much in
 5. As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
 
 
-###Process
+## Process:
 
-step 1 :
-Getting all pics of user from FB
+step 1: Getting all pics of the user from FB
 
-step 2: Those pics will go to data store
+step 2: Those pics will go to datastore
 
-Step 3: Then app will calculate max and min loked pics and then ask user to select max or min liked pics as per his/her choice
+Step 3: Then the app will calculate max and min liked pics and then ask the user to select max or min liked pics as per his/her choice
 
 Step 4: Selected pics are then fed to Google API
 
 Step 5: Google Vision API outputs  labels on pics
 
-Step 6:App gives brief analysis of that pic based on labels in result
+Step 6:App gives a brief analysis of that pic based on labels in result
