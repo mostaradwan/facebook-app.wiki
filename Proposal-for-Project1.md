@@ -12,7 +12,7 @@ Different users will have different analyses based on the type of photos they ha
 
 User has to select date range for photos to be analyzed by our application
 
-![date](https://user-images.githubusercontent.com/50223742/99532741-9f842d80-2959-11eb-8bc2-37dcf8269df2.jpg)
+![select date](https://user-images.githubusercontent.com/50223742/99532919-ea05aa00-2959-11eb-89bc-3dfb76d8372a.jpg)
 
 **User given option to select from "max" or "min" liked photos**
 
