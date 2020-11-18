@@ -49,27 +49,21 @@ User has to select date range for photos to be analyzed by our application
 
 1. To access this Facebook App, the user must give access to their photos and likes to get a review on their image posts or photos.
 
-2. Now the user will choose the date and will also choose the type of photo he wants to be reviewed, it can be a maximum liked photo or a minimum liked 
+2. Now the user will choose the date 
+
+3. Within the date range provided, all the user photos will be fetched by our application and saved in our Google datastore along with their respective likes.
+
+4. Since application has access to likes of photos, the maximum and minimum liked photo for the selected date range will displayed to user 
+
+ 
+5. User will have to now choose the type of photo he/she wants to be reviewed, it can be a maximum liked photo or a minimum liked 
     photo.   
 
-3. If he chooses a maximum liked photo he will get a review by image analysis google API on the things present in the user's photo.
-The user will get a review on what things the user's friends liked most in the user's photo.
+6. For ex: if user chooses a maximum liked photo, it will be sent to google vision API for analyzing the labels present in that photo.
 
-4. If he chooses a minimum liked photo he will get a review by image analysis google API on the things present in the user's photo.
-The user will get a review on what things the user's friends didn't like much in the user's photo.
+7. On the application screen, the user will now be displayed with labels that the user's friends liked the most in any of the photos, ex: sunset, trees, beach
 
-5. As per newness for every time user will get a new photo on maximum or minimum liked photo based on the posted date.
+8. Our application would indicate and inform the user to upload more photos having sunset, trees etc as per the analysis to get more likes and subsequently get ore reach in social network.
 
-### Process:
+9. As for newness is concerned, every time the user will get new and fresh photo selection options based on the date range selected.
 
-step 1: Getting all pics of the user from FB
-
-step 2: Those pics will go to datastore
-
-Step 3: Then the app will calculate max and min liked pics and then ask the user to select max or min liked pics as per his/her choice
-
-Step 4: Selected pics are then fed to Google API
-
-Step 5: Google Vision API outputs  labels on pics
-
-Step 6: App gives a brief analysis of that pic based on labels in result
