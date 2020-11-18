@@ -25,8 +25,12 @@ User has to select date range for photos to be analyzed by our application
 ![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001120.jpg)
 
 **Now, if User selects "Min" liked photo, for ex: the one with 13 likes as shown above, that photo will be fed to Google Vision API**
+
 **Google Vision API will detect the labels on the photo as shown here**
 ![traffic vision API](https://user-images.githubusercontent.com/50223742/99531285-5af79280-2957-11eb-8edc-ecb1150e1f55.png)
+
+
+![20201113001121](https://user-images.githubusercontent.com/50223742/99535636-060b4a80-295e-11eb-976f-c117d672bb5e.jpg)
 
 ## Sample datastore:
 ```json
