@@ -38,7 +38,7 @@ User has to select date range for photos to be analyzed by our application
 }
 ```
 
-
+![datastore](https://user-images.githubusercontent.com/50223742/99534667-a06a8e80-295c-11eb-93ee-af73d740445f.png)
 
 ## App Requirements:
 
