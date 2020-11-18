@@ -10,6 +10,10 @@ Different users will have different analyses based on the type of photos they ha
  
 ## GUI Mock-up Screens:
 
+User has to select date range for photos to be analyzed by our application
+
+![date](https://user-images.githubusercontent.com/50223742/99532741-9f842d80-2959-11eb-8bc2-37dcf8269df2.jpg)
+
 **User given option to select from "max" or "min" liked photos**
 
 ![selection option](https://user-images.githubusercontent.com/50223742/99530690-7f9f3a80-2956-11eb-85cb-87a7b9ac8f63.jpg)
