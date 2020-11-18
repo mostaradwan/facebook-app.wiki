@@ -37,10 +37,11 @@ User has to select date range for photos to be analyzed by our application
 {
 	"photo_id": "954839471708381",
 	"image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-9/125178955_954839471708381_1839396585296945290_n.jpg?_nc_cat=101&ccb=2&_nc_sid=8bfeb9&_nc_ohc=v6fdrkNpNRsAX9CJ0tY&_nc_ht=scontent-sjc3-1.xx&oh=dc8b43b9b09dfb3d2c46224af806fb01&oe=5FD94382",
-	"labels": ["Vehicle", "Metropolitan Area", "Car", "Lane", "TRaffic", "Mode of Transport", "Lighting", "Automotive Lighting"],
 	"likes": "13"
 }
 ```
+
+As per the date range selected, all the users photos in that date range will be stored in our Google datastore.
 
 ![datastore](https://user-images.githubusercontent.com/50223742/99534667-a06a8e80-295c-11eb-93ee-af73d740445f.png)
 
