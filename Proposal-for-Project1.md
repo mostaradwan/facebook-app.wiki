@@ -20,6 +20,10 @@ Different users will have different analyses based on the type of photos they ha
 ### MIN linked photo
 ![](https://raw.githubusercontent.com/dievlone/picBed/master/20201113001120.jpg)
 
+**Now, if User selects "Min" liked photo, for ex: the one with 13 likes as shown above, that photo will be fed to Google Vision API**
+**Google Vision API will detect the labels on the photo as shown here**
+
+
 ## Sample datastore:
 ```json
 {
