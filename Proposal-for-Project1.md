@@ -22,7 +22,7 @@ Different users will have different analyses based on the type of photos they ha
 
 **Now, if User selects "Min" liked photo, for ex: the one with 13 likes as shown above, that photo will be fed to Google Vision API**
 **Google Vision API will detect the labels on the photo as shown here**
-
+![traffic vision API](https://user-images.githubusercontent.com/50223742/99531285-5af79280-2957-11eb-8edc-ecb1150e1f55.png)
 
 ## Sample datastore:
 ```json
