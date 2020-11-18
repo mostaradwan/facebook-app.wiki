@@ -2,7 +2,7 @@
 
 ## Purpose:
 
-We intend to build a Facebook app "FB Photo Analyst", wherein Facebook users have the option of running an analysis on their photos, retrieved from their Facebook account. The Google Vision API is used to run Computer Vision Analysis on those user-photos based on their likes and uploaded date. The labels which have the maximum percentage from the google analysis will be selected and get printed as an asset to the photo. By these labels, the user can have a perspective about his likes from his/her followers/friends. So, the user can post the photos according to our app analysis and gain more reach or likes on Facebook.
+We intend to build a Facebook app "FB Photo Analyst", wherein Facebook users have the option of running an analysis on their photos, retrieved from their Facebook account. The Google Vision API is used to detect "labels" on selected photos. Based on those labels, our application will provide a brief analysis report to user, which will give an insight on the likes and dislikes from his/her followers/friends. It will enable user to take and upload more photos related to the labels detected and avoid those which got less/minimum likes. So, the user can post the photos according to our app analysis and gain more reach, likes and followers on Facebook.
 
 ## Highlights:
 
@@ -66,7 +66,7 @@ As per the date range selected, all the users photos in that date range will be 
 
 6. For ex: if user chooses a maximum liked photo, it will be sent to google vision API for analyzing the labels present in that photo.
 
-7. On the application screen, the user will now be displayed with labels that the user's friends liked the most in any of the photos, ex: sunset, trees, beach
+7. On the application screen, the user will now be displayed with labels that the user's friends liked the most in that particular photo, ex: sunset, trees, beach
 
 8. Our application would indicate and inform the user to upload more photos having sunset, trees etc as per the analysis to get more likes and subsequently get ore reach in social network.
 
