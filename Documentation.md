@@ -112,6 +112,8 @@ In order to be more realistic and see working of our app in real world, we asked
 
 ### 4) GAE Issues & GAE Datastore
  
+GAE Issues: No major issues encountered in GAE. Everything updating, storing and working correctly.
+
 In Facebook Photo Guide, as and when user checkmarks the box agreeing to confirm the use of user's fb data and clicks on "Retrieve photos" button, all the photos in user's fb account are fetched and stored in Google datastore. The photos are stored with their properties like data created, likes received, user data.
 
 When max liked photo button is clicked, then the maximum liked photo within the selected date range is returned by querying the date and like of photos.
@@ -174,10 +176,23 @@ In datastore, for the same key value, the number of like now increases by 1
 ![1 like in ds](https://user-images.githubusercontent.com/50223742/101001274-c45cd100-3513-11eb-92fa-22a140c0e87d.png)
 
 
-### 5)
+### 5) Java Documentation
 
-### 6)
+Java files in our application:
 
-### 7)
+getData.java is used to parse the json response from Vision api. It gets the data we need and stores on Google Datastore
 
-### 8)
+MaxPhotos.java filters the max liked photo and date then sends to front-end of application
+
+MinPhotos.java filters the minimum liked photo and date selected then sends them to front-end of application4
+
+MaxPhotosAnalytics.java gets the Google Vision API result based on the image url
+
+### 6) Code
+
+### 7)Youtube Video
+
+https://www.youtube.com/watch?v=cXTlO4XYWvE&feature=youtu.be
+
+### 8)Analytics
+
