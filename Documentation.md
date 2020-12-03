@@ -12,12 +12,15 @@ This application will enable user to take and upload more photos related to the 
 
 This is  a screenshot of our shared Github repository:
 
-img
+
+![git](https://user-images.githubusercontent.com/50223742/100991329-bbfe9900-3507-11eb-9a12-5f978b6f7a87.png)
 
 
 This a screenshot of commit history on our Gitthib page:
 
-img
+
+![commit](https://user-images.githubusercontent.com/50223742/100991403-ce78d280-3507-11eb-84c5-6911b2dc69bb.png)
+
 
 Filenames with their description is as follows:
 
