@@ -122,37 +122,46 @@ Our Google App Engine's dashboard is displayed in following screenshot
 
 Min liked photos in application before uploading a new photo on user's fb account:
 
-0
+![0](https://user-images.githubusercontent.com/50223742/101001181-a42d1200-3513-11eb-98f1-039c632d4361.png)
 
 When a new photo is uploaded on fb account:
 
-1
 
-2
+![1](https://user-images.githubusercontent.com/50223742/101001190-a8592f80-3513-11eb-9e13-3b63a2c718f9.png)
+
+
+![2](https://user-images.githubusercontent.com/50223742/101001199-abecb680-3513-11eb-9031-3b0fec29b796.png)
 
 New photo is available now in application, user can see it by updating date range to current date and selecting min liked photos:
 
-2.5
 
-3
+![2 5](https://user-images.githubusercontent.com/50223742/101001203-ae4f1080-3513-11eb-99f5-5c9a15650397.png)
+
+
+
+![3](https://user-images.githubusercontent.com/50223742/101001210-b018d400-3513-11eb-9c11-48fe0b0bf8f0.png)
 
 Analytics of newly uploaded photo:
 
-4
+
+![4](https://user-images.githubusercontent.com/50223742/101001225-b313c480-3513-11eb-8419-ff3a51a666d4.png)
 
 In Datastore, one can see the change as the new pic has been added in it. 
 
 When the photo does not have any likes, in datastore one can view the key of photo and number of likes it has:
 
-0
+
+![0 like in ds](https://user-images.githubusercontent.com/50223742/101001250-bd35c300-3513-11eb-8cb7-798afa7eb0e2.png)
 
 The photo can now be liked once:
 
-like
+
+![like the new pic](https://user-images.githubusercontent.com/50223742/101001266-c0c94a00-3513-11eb-95fa-0de17e98512e.png)
 
 In datastore, for the same key value, the number of like now increases by 1
 
-1
+
+![1 like in ds](https://user-images.githubusercontent.com/50223742/101001274-c45cd100-3513-11eb-92fa-22a140c0e87d.png)
 
 
 ### 5)
