@@ -42,38 +42,6 @@ MaxPhotosAnalytics.java gets the Google Vision API result based on the image url
 ### 3) Demonstration of Application working
 
 
-![1](https://user-images.githubusercontent.com/50223742/100992892-907cae00-3509-11eb-8900-a05c167b01de.png)
-
-
-![2](https://user-images.githubusercontent.com/50223742/100992903-94103500-3509-11eb-85b1-1457349157fc.png)
-
-
-![3](https://user-images.githubusercontent.com/50223742/100992934-9a061600-3509-11eb-99f2-fb8d969dfc7e.png)
-
-
-![4](https://user-images.githubusercontent.com/50223742/100992952-9ffbf700-3509-11eb-83b5-bfd1a49a1e8e.png)
-
-
-![5](https://user-images.githubusercontent.com/50223742/100992962-a38f7e00-3509-11eb-83f6-63e3b317d729.png)
-
-
-![6](https://user-images.githubusercontent.com/50223742/100992970-a7bb9b80-3509-11eb-9b6f-d18de0f63886.png)
-
-
-![7](https://user-images.githubusercontent.com/50223742/100992982-aab68c00-3509-11eb-859b-49807f47a463.png)
-
-
-![8](https://user-images.githubusercontent.com/50223742/100992990-ae4a1300-3509-11eb-9a1b-93ef323ab8b4.png)
-
-
-![9](https://user-images.githubusercontent.com/50223742/100993009-b43ff400-3509-11eb-9045-cc67c8e5722f.png)
-
-
-![10](https://user-images.githubusercontent.com/50223742/100993029-b904a800-3509-11eb-84c3-17aa240fc91b.png)
-
-
-![11](https://user-images.githubusercontent.com/50223742/100993039-bdc95c00-3509-11eb-9450-626d66b31821.png)
-
 
 In order to be more realistic and see working of our app in real world, we asked one of our friends to use the app through his fb id and send us the screenshots of his usage and results, as follows:
 
