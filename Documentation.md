@@ -111,6 +111,13 @@ In order to be more realistic and see working of our app in real world, we asked
 
 
 ### 4) GAE Issues & GAE Datastore
+ 
+In Facebook Photo Guide, as and when user checkmarks the box agreeing to confirm the use of user's fb data and clicks on "Retrieve photos" button, all the photos in user's fb account are fetched and stored in Google datastore. The photos are stored with their properties like data created, likes received, user data.
+
+
+Our Google App Engine's dashboard is displayed in following screenshot
+
+
 
 ### 5)
 
