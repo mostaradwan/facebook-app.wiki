@@ -114,9 +114,45 @@ In order to be more realistic and see working of our app in real world, we asked
  
 In Facebook Photo Guide, as and when user checkmarks the box agreeing to confirm the use of user's fb data and clicks on "Retrieve photos" button, all the photos in user's fb account are fetched and stored in Google datastore. The photos are stored with their properties like data created, likes received, user data.
 
+When max liked photo button is clicked, then the maximum liked photo within the selected date range is returned by querying the date and like of photos.
+
+When min liked photo button is clicked, then the minimum liked photo within the selected date range is returned by querying the date and like of photos.
 
 Our Google App Engine's dashboard is displayed in following screenshot
 
+Min liked photos in application before uploading a new photo on user's fb account:
+
+0
+
+When a new photo is uploaded on fb account:
+
+1
+
+2
+
+New photo is available now in application, user can see it by updating date range to current date and selecting min liked photos:
+
+2.5
+
+3
+
+Analytics of newly uploaded photo:
+
+4
+
+In Datastore, one can see the change as the new pic has been added in it. 
+
+When the photo does not have any likes, in datastore one can view the key of photo and number of likes it has:
+
+0
+
+The photo can now be liked once:
+
+like
+
+In datastore, for the same key value, the number of like now increases by 1
+
+1
 
 
 ### 5)
