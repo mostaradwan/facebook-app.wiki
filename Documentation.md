@@ -41,11 +41,70 @@ MaxPhotosAnalytics.java gets the Google Vision API result based on the image url
 
 ### 3) Demonstration of Application working
 
+![1](https://user-images.githubusercontent.com/50223742/100994270-45639a80-350b-11eb-906a-db6094aadd41.png)
+
+
+
+![2](https://user-images.githubusercontent.com/50223742/100994278-47c5f480-350b-11eb-8963-e2e8501bee02.png)
+
+
+
+![3](https://user-images.githubusercontent.com/50223742/100994291-498fb800-350b-11eb-9fe6-c16f818e8864.png)
+
+
+
+![4](https://user-images.githubusercontent.com/50223742/100994298-4b597b80-350b-11eb-8767-35cacdedbf23.png)
+
+
+
+![5](https://user-images.githubusercontent.com/50223742/100994319-501e2f80-350b-11eb-8183-875bc9374869.png)
+
+
+
+![6](https://user-images.githubusercontent.com/50223742/100994325-53192000-350b-11eb-883b-713aa7b5c5f3.png)
+
+
+
+![7](https://user-images.githubusercontent.com/50223742/100994349-57ddd400-350b-11eb-8728-3ed259d3339f.png)
+
+
+
+![8](https://user-images.githubusercontent.com/50223742/100994355-5a402e00-350b-11eb-9741-89274012f056.png)
+
+
+
+![9](https://user-images.githubusercontent.com/50223742/100994373-5f04e200-350b-11eb-8251-85d0d84d672e.png)
+
+
+
+![10](https://user-images.githubusercontent.com/50223742/100994381-61ffd280-350b-11eb-8884-5d6f870fb10f.png)
+
+
+
+![11](https://user-images.githubusercontent.com/50223742/100994407-662bf000-350b-11eb-8201-ce5ccd4801c4.png)
 
 
 In order to be more realistic and see working of our app in real world, we asked one of our friends to use the app through his fb id and send us the screenshots of his usage and results, as follows:
 
 
+
+![12](https://user-images.githubusercontent.com/50223742/100994414-688e4a00-350b-11eb-80a6-fd38098602c6.png)
+
+
+
+![13](https://user-images.githubusercontent.com/50223742/100994426-6af0a400-350b-11eb-85d2-dab0e0f951f4.png)
+
+
+![14](https://user-images.githubusercontent.com/50223742/100994430-6d52fe00-350b-11eb-9adc-4723c5c1c9e4.png)
+
+
+![15](https://user-images.githubusercontent.com/50223742/100994445-704dee80-350b-11eb-9372-7dee1fa0e381.png)
+
+
+![16](https://user-images.githubusercontent.com/50223742/100994449-7217b200-350b-11eb-9a1c-cf56217f0825.png)
+
+
+![17](https://user-images.githubusercontent.com/50223742/100994459-747a0c00-350b-11eb-86f4-c2b8f2a548a1.png)
 
 
 
