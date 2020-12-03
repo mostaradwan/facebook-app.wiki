@@ -1,6 +1,9 @@
 ### 1) Introduction
 
-**Super Like (can be changed)**
+Name : Facebook Review Guide
+FB Application URL:https://developers.facebook.com/apps/2404782669818429/dashboard/ 
+GAE URl: https://project1-295919.wl.r.appspot.com/
+
 
 ### 2) Description
 
