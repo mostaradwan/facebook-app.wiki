@@ -118,7 +118,17 @@ When max liked photo button is clicked, then the maximum liked photo within the 
 
 When min liked photo button is clicked, then the minimum liked photo within the selected date range is returned by querying the date and like of photos.
 
-Our Google App Engine's dashboard is displayed in following screenshot
+Our Google App Engine's dashboard with app usage is displayed in following screenshot
+
+
+![gae usage](https://user-images.githubusercontent.com/50223742/101001813-74323e80-3514-11eb-8193-acbac56109d4.png)
+
+
+ This is our Google Datastore used to store all photos of users with their properrties:
+
+
+![gae ds](https://user-images.githubusercontent.com/50223742/101001822-772d2f00-3514-11eb-90f4-7f2d136f430d.png)
+
 
 Min liked photos in application before uploading a new photo on user's fb account:
 
