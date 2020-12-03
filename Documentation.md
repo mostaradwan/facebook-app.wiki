@@ -178,6 +178,10 @@ In datastore, for the same key value, the number of like now increases by 1
 
 ### 5) Java Documentation
 
+Java Doc
+
+http://csweb01.csueastbay.edu/~my2574/fb-project1/temp/index.html
+
 Java files in our application:
 
 getData.java is used to parse the json response from Vision api. It gets the data we need and stores on Google Datastore
