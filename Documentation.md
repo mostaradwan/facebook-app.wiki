@@ -38,6 +38,8 @@ MaxPhotosAnalytics.java gets the Google Vision API result based on the image url
 
 ### 3) Demonstration of Application working
 
+
+
 ### 4) GAE Issues & GAE Datastore
 
 ### 5)
